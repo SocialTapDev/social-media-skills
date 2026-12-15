@@ -27,7 +27,7 @@ Your agent does the research now and hands you the report, every number linked t
 | [Comment mining](skills/socialtap-comment-mining/SKILL.md) | "Mine the comments on Ali Abdaal's last ten videos: what do people ask, what do they complain about, and what would they pay for?" | The audience's questions, objections, pain points, requests and buying signals, ranked by how often they come up, with quotes and links |
 | [Creator vetting](skills/socialtap-creator-vetting/SKILL.md) | "Vet @emmachamberlain for a sponsorship with our coffee brand: real engagement, past sponsors, anything risky." | A vetting report with the evidence and a go, caution or no-go recommendation |
 | [Reddit monitoring](skills/socialtap-reddit-monitoring/SKILL.md) | "Find Reddit threads from the last week where people ask for a tool like ours (a CRM for freelancers) and tell me which ones to answer." | One table of matches with their links, buying intent and whether they already have a good answer, the ones worth answering first |
-| [Content repurposing](skills/socialtap-content-repurposing/SKILL.md) | "Turn this YouTube video into a LinkedIn post, an X thread and three Shorts clips with timestamps." | The moments worth clipping with their timestamps, and a draft for each platform the user names, every line traceable to what the speaker said |
+| [Content repurposing](skills/socialtap-content-repurposing/SKILL.md) | "Turn this YouTube video into a LinkedIn post, an X thread and three Shorts clips with timestamps." | The moments worth clipping with their timestamps, and a draft for each platform you names, every line traceable to what the speaker said |
 
 ## Build skills
 
