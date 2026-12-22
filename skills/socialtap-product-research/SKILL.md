@@ -59,7 +59,7 @@ If SocialTap tools (`find_endpoint`, `call_endpoint`) are in your tool list, cal
 
 | Data | MCP tool | API request | Price |
 | --- | --- | --- | --- |
-| TikTok Shop · Search | search with platform "tiktokshop", type "products" | [`GET /v1/tiktokshop/search_products?query=ashwagandha`](https://socialtap.dev/docs/reference/tiktokshop/search-products/index.md) | 1 credit per page |
+| TikTok Shop · Search | search with platform "tiktokshop", type "products" | [`GET /v1/tiktokshop/search_products?query=lip gloss`](https://socialtap.dev/docs/reference/tiktokshop/search-products/index.md) | 1 credit per page |
 | TikTok Shop · Product | call_endpoint with endpoint "tiktokshop.product" | [`GET /v1/tiktokshop/product?url=https://www.tiktok.com/shop/pdp/1729587769570529799`](https://socialtap.dev/docs/reference/tiktokshop/product/index.md) | 1 credit per request |
 | TikTok Shop · Reviews | call_endpoint with endpoint "tiktokshop.reviews" | [`GET /v1/tiktokshop/reviews?url=https://shop.tiktok.com/us/pdp/root-labs-liposomal-magnesium-gummies-stress-relief-sleep/1729477768109462617`](https://socialtap.dev/docs/reference/tiktokshop/reviews/index.md) | 1 credit per page |
 | Amazon · Product Search | search with platform "amazon", type "products" | [`GET /v1/amazon/search_products?query=wireless earbuds`](https://socialtap.dev/docs/reference/amazon/search-products/index.md) | 1 credit per page |
