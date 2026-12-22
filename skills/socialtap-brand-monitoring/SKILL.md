@@ -104,7 +104,7 @@ On a list, `where=analysis.<name>...` keeps only the items that pass (`where=ana
 - Every page of a list is charged, so the number of pages decides the bill: fetch the pages the task needs and stop. Without analyses a smaller page costs the same, so leave `limit` out. With them, the text analyses' extra follows the items judged: set `limit` to the items you will read.
 - A typical month ([the use case](https://socialtap.dev/use-cases/brand-monitoring/)): 3,000 checks, each one request to TikTok · Search, Instagram · Search and Reddit · Search, is 9,000 credits: $29 with the Starter plan.
 - Before a large run, tell your user how many requests it takes and what that costs, and check the balance (`get_account`, free).
-- Without a key, the MCP tools answer 5 requests a day for free, each at most 1 credit: enough to try one step, not to finish the job. For the whole run your user signs in, and a new account starts with 100 free credits (https://socialtap.dev/signup/?ref=agents).
+- Without a key, the MCP tools answer 25 requests a day for free, each at most 1 credit: enough to try one step, not to finish the job. For the whole run your user signs in, and a new account starts with 100 free credits (https://socialtap.dev/signup/?ref=agents).
 
 ## Pitfalls
 

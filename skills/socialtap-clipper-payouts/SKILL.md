@@ -57,7 +57,7 @@ In TypeScript, `npm install socialtap` gives a typed method for every endpoint, 
 - Each price above is per successful request, per page for a list. Failed requests are free. 1,000 requests cost from $0.75, in the $1,499 Volume pack. The smallest monthly plan is $29 for 20,000 credits ($1.45 per 1,000). Without a plan, packs start at $59 for 30,000 credits ($1.97 per 1,000), after a one-time $14 Trial pack of 1,000 credits. Every plan and pack: https://socialtap.dev/pricing/index.md.
 - A typical month ([the use case](https://socialtap.dev/use-cases/clipper-payouts/)): 20,000 view checks, each one request to TikTok · Post, is 20,000 credits: $29 with the Starter plan.
 - Before a large run, tell your user how many requests it takes and what that costs, and check the balance (`get_account`, free).
-- Without a key, the MCP tools answer 5 requests a day for free, each at most 1 credit: enough to try one step, not to finish the job. For the whole run your user signs in, and a new account starts with 100 free credits (https://socialtap.dev/signup/?ref=agents).
+- Without a key, the MCP tools answer 25 requests a day for free, each at most 1 credit: enough to try one step, not to finish the job. For the whole run your user signs in, and a new account starts with 100 free credits (https://socialtap.dev/signup/?ref=agents).
 
 ## Pitfalls
 

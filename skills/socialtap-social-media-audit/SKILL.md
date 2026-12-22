@@ -112,7 +112,7 @@ Published engagement rates by account size, to say whether an account does well 
 - Every page of a list is charged, so the number of pages decides the bill: fetch the pages the task needs and stop. Leave `limit` out: a smaller page costs the same.
 - A typical month ([the use case](https://socialtap.dev/use-cases/social-media-audit/)): 100 accounts, each one request to TikTok · Profile, TikTok · Engagement and TikTok · Posts, is 300 credits: $14 with the Trial pack.
 - Before a large run, tell your user how many requests it takes and what that costs, and check the balance (`get_account`, free).
-- Without a key, the MCP tools answer 5 requests a day for free, each at most 1 credit: enough to try one step, not to finish the job. For the whole run your user signs in, and a new account starts with 100 free credits (https://socialtap.dev/signup/?ref=agents).
+- Without a key, the MCP tools answer 25 requests a day for free, each at most 1 credit: enough to try one step, not to finish the job. For the whole run your user signs in, and a new account starts with 100 free credits (https://socialtap.dev/signup/?ref=agents).
 
 ## Pitfalls
 

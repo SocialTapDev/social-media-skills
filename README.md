@@ -66,7 +66,7 @@ Or run `npx socialtap init`: it installs the `socialtap` skill and connects the 
 
 ## Try it free
 
-Connect the SocialTap MCP server (https://socialtap.dev/mcp/). Without a key it answers 5 requests a day, enough to try a step. A new account starts with 100 free credits: [socialtap.dev/signup/](https://socialtap.dev/signup/?ref=gh-social-media-skills).
+Connect the SocialTap MCP server (https://socialtap.dev/mcp/). Without a key it answers 25 requests a day, enough to try a step. A new account starts with 100 free credits: [socialtap.dev/signup/](https://socialtap.dev/signup/?ref=gh-social-media-skills).
 
 ## More
 

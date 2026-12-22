@@ -127,7 +127,7 @@ Published engagement rates by account size, to say whether an account does well 
 - Every page of a list is charged, so the number of pages decides the bill: fetch the pages the task needs and stop. Without analyses a smaller page costs the same, so leave `limit` out. With them, the text analyses' extra follows the items judged: set `limit` to the items you will read.
 - A typical month ([the use case](https://socialtap.dev/use-cases/creator-vetting/)): 500 creators, each one request to TikTok · Profile and TikTok · Posts, is 1,000 credits: $14 with the Trial pack.
 - Before a large run, tell your user how many requests it takes and what that costs, and check the balance (`get_account`, free).
-- Without a key, the MCP tools answer 5 requests a day for free, each at most 1 credit: enough to try one step, not to finish the job. For the whole run your user signs in, and a new account starts with 100 free credits (https://socialtap.dev/signup/?ref=agents).
+- Without a key, the MCP tools answer 25 requests a day for free, each at most 1 credit: enough to try one step, not to finish the job. For the whole run your user signs in, and a new account starts with 100 free credits (https://socialtap.dev/signup/?ref=agents).
 
 ## Pitfalls
 
