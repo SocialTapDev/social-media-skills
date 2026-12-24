@@ -1,6 +1,6 @@
 # Social media skills for AI agents
 
-Agent Skills that research and build on live public data from TikTok, Instagram, Facebook, YouTube, Reddit, Threads, GitHub, LinkedIn and 32 more platforms. They work in Claude Code, Codex, Grok Build (formerly Cursor) and any agent that loads skills (SKILL.md). Each one does a job end to end: what to ask you, the calls in order, the method, the report and what it costs.
+Agent Skills that research and build on live public data from TikTok, Instagram, Facebook, YouTube, Reddit, Threads, GitHub, LinkedIn and 34 more platforms. They work in Claude Code, Codex, Grok Build (formerly Cursor) and any agent that loads skills (SKILL.md). Each one does a job end to end: what to ask you, the calls in order, the method, the report and what it costs.
 
 ```sh
 npx skills add SocialTapDev/social-media-skills
