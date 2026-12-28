@@ -106,7 +106,7 @@ On a list, `where=analysis.<name>...` keeps only the items that pass (`where=ana
 
 ## What it costs
 
-- Each price above is per successful request, per page for a list. Failed requests are free. 1,000 requests cost from $0.75, in the $1,499 Volume pack. The smallest monthly plan is $29 for 20,000 credits ($1.45 per 1,000). Without a plan, packs start at $59 for 30,000 credits ($1.97 per 1,000), after a one-time $14 Trial pack of 1,000 credits. Every plan and pack: https://socialtap.dev/pricing/index.md.
+- Each price above is per successful request, per page for a list. Failed requests are free. 1,000 requests cost from $0.75, in the $1,499 Volume pack. The smallest monthly plan is $29 for 20,000 credits ($1.45 per 1,000). Without a plan, packs start at $29 for 10,000 credits ($2.90 per 1,000), after a one-time $14 Trial pack of 1,000 credits. Every plan and pack: https://socialtap.dev/pricing/index.md.
 - The analyses add their own price to each request that asks for them (above).
 - Every page of a list is charged, so the number of pages decides the bill: fetch the pages the task needs and stop. Without analyses a smaller page costs the same, so leave `limit` out. With them, the text analyses' extra follows the items judged: set `limit` to the items you will read.
 - A typical month ([the use case](https://socialtap.dev/use-cases/comment-mining/)): 100 posts, each one request to YouTube · Comments and TikTok · Comments, is 200 credits: $14 with the Trial pack.
