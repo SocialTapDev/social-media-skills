@@ -93,7 +93,7 @@ In TypeScript, `npm install socialtap` gives a typed method for every endpoint, 
 
 ## What it costs
 
-- Each price above is per successful request, per page for a list. Failed requests are free. 1,000 requests cost from $0.75, in the $1,499 Volume pack. The smallest monthly plan is $29 for 20,000 credits ($1.45 per 1,000). Without a plan, packs start at $29 for 10,000 credits ($2.90 per 1,000), after a one-time $14 Trial pack of 1,000 credits. Every plan and pack: https://socialtap.dev/pricing/index.md.
+- Each price above is per successful request, per page for a list. Failed requests are free. 1,000 requests cost from $0.75, in the $1,499 Volume pack. The smallest monthly plan is $29 for 20,000 credits ($1.45 per 1,000). Without a plan, packs start at $29 for 10,000 credits ($2.90 per 1,000), after a one-time $14 Trial pack of 2,000 credits. Every plan and pack: https://socialtap.dev/pricing/index.md.
 - Every page of a list is charged, so the number of pages decides the bill: fetch the pages the task needs and stop. Leave `limit` out: a smaller page costs the same.
 - A typical month ([the use case](https://socialtap.dev/use-cases/ad-monitoring/)): 1,000 advertiser checks, each one request to Facebook Ad Library · Search, TikTok Ad Library · Search and Google Ads Transparency Center · Advertiser Ads, is 3,000 credits: $29 with the Starter plan.
 - Before a large run, tell your user how many requests it takes and what that costs, and check the balance (`get_account`, free).
